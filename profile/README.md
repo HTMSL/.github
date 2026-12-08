@@ -76,6 +76,7 @@ Browse our [repositories](https://github.com/orgs/HTMSL/repositories) for projec
 
 ## 🏆 Top contributors
 
+<!-- TOP-CONTRIBUTORS:START -->
 <table>
   <tr>
     <td align="center"><a href="https://github.com/ezrankayamba"><img src="https://github.com/ezrankayamba.png?size=100" width="80" alt="ezrankayamba" /><br /><sub><b>Ezra Nkayamba</b></sub></a><br /><sub>11,554 commits</sub></td>
@@ -87,6 +88,7 @@ Browse our [repositories](https://github.com/orgs/HTMSL/repositories) for projec
 </table>
 
 <sub>Commits on default branches across all HTMSL repositories, as of 8 December 2026 (20,413 in total).</sub>
+<!-- TOP-CONTRIBUTORS:END -->
 
 ## 🤝 Work with us
 
