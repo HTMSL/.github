@@ -74,6 +74,20 @@
 
 Browse our [repositories](https://github.com/orgs/HTMSL/repositories) for projects, experiments, reusable tools, and documentation. The pinned repositories show what we're building right now.
 
+## 🏆 Top contributors
+
+<table>
+  <tr>
+    <td align="center"><a href="https://github.com/ezrankayamba"><img src="https://github.com/ezrankayamba.png?size=100" width="80" alt="ezrankayamba" /><br /><sub><b>Ezra Nkayamba</b></sub></a><br /><sub>11,554 commits</sub></td>
+    <td align="center"><a href="https://github.com/justinecodez"><img src="https://github.com/justinecodez.png?size=100" width="80" alt="justinecodez" /><br /><sub><b>Justine Mahinyila</b></sub></a><br /><sub>2,702 commits</sub></td>
+    <td align="center"><a href="https://github.com/Jirunga"><img src="https://github.com/Jirunga.png?size=100" width="80" alt="Jirunga" /><br /><sub><b>Jirunga</b></sub></a><br /><sub>2,568 commits</sub></td>
+    <td align="center"><a href="https://github.com/Ntonsite"><img src="https://github.com/Ntonsite.png?size=100" width="80" alt="Ntonsite" /><br /><sub><b>Ntonsite Mwamlima</b></sub></a><br /><sub>1,717 commits</sub></td>
+    <td align="center"><a href="https://github.com/adryxTZ"><img src="https://github.com/adryxTZ.png?size=100" width="80" alt="adryxTZ" /><br /><sub><b>Adrian Mvungi</b></sub></a><br /><sub>563 commits</sub></td>
+  </tr>
+</table>
+
+<sub>Commits on default branches across all HTMSL repositories, as of 8 December 2026 (20,413 in total).</sub>
+
 ## 🤝 Work with us
 
 We welcome constructive ideas, thoughtful contributions, and partnerships aligned with our mission.
